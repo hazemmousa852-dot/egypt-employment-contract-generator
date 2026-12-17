@@ -211,6 +211,11 @@ export default function Home() {
                   <span className="flex items-center gap-1.5 text-foreground/80"><FileSignature size={15} className="text-[var(--seal)]" /> كل بندٍ مرقم بالمادة القانونية الموجبة</span>
                   <span className="flex items-center gap-1.5 text-foreground/80"><PrinterCheck size={15} className="text-[var(--seal)]" /> نسخة A4 رسمية بنسخها الأربع</span>
                 </div>
+                <div className="mt-6">
+                  <Button variant="outline" size="sm" asChild className="gap-2 font-semibold">
+                    <a href="https://youtu.be/UADYkafr8iY" target="_blank" rel="noopener noreferrer">▶ شرح استخدام الأداة</a>
+                  </Button>
+                </div>
                 <div className="mt-6 flex items-center gap-2 text-[0.72rem] text-muted-foreground">
                   <StampLogo size={20} />
                   <span>وثّق اتفاقك كما توثّقه دواوين القانون — بنودًا مرقمة وتاريخ نهاية محسوبًا وختمًا رسميًا.</span>
