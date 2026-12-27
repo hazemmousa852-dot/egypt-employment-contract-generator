@@ -140,7 +140,7 @@ export function buildEnClauses(d: ContractData): EnClause[] {
       number: 10,
       title: "Annual Periodic Allowance",
       articleRef: "",
-      text: `The Employee shall be entitled to an annual periodic allowance of not less than three percent (3%) of the insurance subscription wage.`,
+      text: `The Employee shall be entitled to an annual periodic allowance of not less than three percent (3%) of the insurance subscription wage, subject to a minimum of EGP 350, having regard to the due dates of the allowance under Article (12) of the Labour Law and Minister of Planning and Economic Development Decree No. (104) of 2026.`,
     },
     {
       number: 11,
